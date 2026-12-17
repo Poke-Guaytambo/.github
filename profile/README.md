@@ -41,8 +41,8 @@ No hay un villano. La ciudad acumuló descuido y malos hábitos. **Don Segundo**
 | Desarrolladores |
 |---|
 | Mateo Auz |
-| Kerly Chicaiza |
 | Sebastián Acaro |
+| Kerly Chicaiza |
 | Santiago Mora |
 
 <br>
