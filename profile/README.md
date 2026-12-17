@@ -11,8 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Poke-Guaytambo/guaytambo-dex">Conoce el proyecto</a> ·
-  <a href="https://github.com/Poke-Guaytambo/guaytambo-dex/blob/develop/docs/DISENO.md">Documento de diseño</a> ·
-  <a href="https://github.com/Poke-Guaytambo/guaytambo-dex/issues/new/choose">Súmate</a>
+  <a href="https://github.com/Poke-Guaytambo/guaytambo-dex/blob/develop/docs/DISENO.md">Documento de diseño</a>
 </p>
 
 ---
@@ -35,29 +34,26 @@ No hay un villano. La ciudad acumuló descuido y malos hábitos. **Don Segundo**
 
 **Avenida Cevallos → Parque Cevallos → Teófilo López → Mercado Modelo**, donde espera el Gran Moho. El Parque Montalvo entra si el tiempo alcanza.
 
-## Camino a la demo
-
-| Fecha | Meta |
-|---|---|
-| 28 dic 2026 | Avenida jugable: caminar, pelear y limpiar |
-| 4 ene 2027 | Primer sector completo |
-| 11 ene 2027 | Combate completo |
-| 15 ene 2027 | Todo el contenido |
-| **18 ene 2027** | **Demo publicada** |
-
 ## Quiénes lo hacemos
 
-| Desarrollo | Arte |
-|---|---|
-| Mateo Auz | Diseñadora principal |
-| Kerly Chicaiza | Diseñadora de apoyo |
-| Sebastián Acaro | |
-| Santiago Mora | |
+### Desarrollo
+
+| Desarrolladores |
+|---|
+| Mateo Auz |
+| Kerly Chicaiza |
+| Sebastián Acaro |
+| Santiago Mora |
+
+<br>
+
+### Arte
+
+| Diseñadoras |
+|---|
+| Diseñadora principal |
+| Diseñadora de apoyo |
 
 ## Con qué está hecho
 
 **Godot 4.7.2** y GDScript · pixel art con **LibreSprite** · versión web primero.
-
-## ¿Te quieres sumar?
-
-Buscamos gente para programar, dibujar o investigar sobre Ambato. [Escríbenos aquí](https://github.com/Poke-Guaytambo/guaytambo-dex/issues/new/choose).
